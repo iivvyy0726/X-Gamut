@@ -18,6 +18,7 @@ X GAMUT 的主要能力：
 | [`docs/X-Gamut分色软件指南.md`](docs/X-Gamut分色软件指南.md) | 指南正文（Markdown），含 36 张截图，公式已改为 LaTeX 排版 |
 | [`X Gamut分色软件指南.pdf`](<X Gamut分色软件指南.pdf>) | PDF 原文（A4，22 页） |
 | [`X Gamut分色软件指南.docx`](<X Gamut分色软件指南.docx>) | 原始 Word 稿，可编辑 |
+| [`X_Gamut_4.3_安装故障诊断报告.docx`](X_Gamut_4.3_%E5%AE%89%E8%A3%85%E6%95%85%E9%9A%9C%E8%AF%8A%E6%96%AD%E6%8A%A5%E5%91%8A.docx) | X Gamut 4.3 安装故障诊断报告（Word） |
 | [`assets/images/`](assets/images) | 从原稿中提取的插图，按出现顺序编号 |
 
 ## 关键参数速查
